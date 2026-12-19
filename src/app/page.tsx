@@ -31,12 +31,6 @@ const projectMedia: MediaItem[] = [
     title: 'OJTMoni',
     subtitle: 'Internship Monitoring System',
   },
-  {
-    type: 'video',
-    src: '/videos/InShot_20240509_195843430.mp4',
-    title: 'Byte',
-    subtitle: 'Peripherals E-Commerce',
-  },
     {
     type: 'video',
     src: '/videos/carws.mp4',
@@ -84,39 +78,6 @@ const worksMedia: MediaItem[] = [
   },
 ];
 
-const shortsLinks = [
-  {
-    url: 'https://m.youtube.com/shorts/BBQyhWfyDMY',
-    title: 'Mizumi CSS Framework',
-    description: 'A Tailwind-like CSS framework with animation class names powered by GSAP (including ScrollTrigger).',
-  },
-  {
-    url: 'https://m.youtube.com/shorts/BLeAEa-NIqE',
-    title: 'Mobile Vibe-Coding AI Chat',
-    description: 'An AI chat that can write and edit directly in your directory from your phone.',
-  },
-  {
-    url: 'https://m.youtube.com/shorts/U-nkvZL71xk',
-    title: 'Hana AI (Offline Voice Translator)',
-    description: 'Expo/React Native offline voice app: talk with an AI and translate English↔Japanese via text and voice.',
-  },
-  {
-    url: 'https://m.youtube.com/shorts/-aKXDlEF4cE',
-    title: 'ATOffice',
-    description: 'A mobile office app with multiple AIs collaborating in real time to complete project tasks.',
-  },
-];
-
-const extractYouTubeVideoId = (url: string): string => {
-  const shortMatch = url.match(/shorts\/([A-Za-z0-9_-]{11})/);
-  if (shortMatch?.[1]) return shortMatch[1];
-
-  const watchMatch = url.match(/[?&]v=([A-Za-z0-9_-]{11})/);
-  if (watchMatch?.[1]) return watchMatch[1];
-
-  return url;
-};
-
 const Home: React.FC = () => {
   const zoomSectionRef = useRef<HTMLElement>(null);
   const zoomInnerRef = useRef<HTMLDivElement>(null);
@@ -129,7 +90,6 @@ const Home: React.FC = () => {
   const [currentMedia, setCurrentMedia] = useState<MediaItem | null>(null);
   const [currentMediaList, setCurrentMediaList] = useState<MediaItem[]>([]);
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [activeShortId, setActiveShortId] = useState<string | null>(null);
 
   // Modal handlers
   const openModal = useCallback((media: MediaItem, mediaList: MediaItem[] = [], index: number = 0) => {
@@ -719,7 +679,7 @@ const Home: React.FC = () => {
             {/* Car Wash Reservation Video Showcase */}
             <div 
               className="movie anime brackets mt-16 cursor-pointer group"
-              onClick={() => openModal(projectMedia[3], projectMedia, 3)}
+              onClick={() => openModal(projectMedia[2], projectMedia, 2)}
             >
               <div className="relative overflow-hidden">
                 <video 
@@ -748,127 +708,7 @@ const Home: React.FC = () => {
                 </div>
               </div>
             </div>
-
-            {/* Byte - MERN E-commerce (First Project) */}
-            <h2 className="ttl anime mt-24">
-              Byte
-            </h2>
-            <p className="anime decode-subtitle">
-              E-Commerce Platform
-            </p>
-            <p className="anime">
-              A full-featured e-commerce platform for computer peripherals.<br />
-              Complete with user authentication, product catalog,<br />
-              shopping cart, and checkout functionality.
-            </p>
-            <p className="anime decode-tech-stack">
-              Built with MERN Stack (MongoDB, Express, React, Node.js)
-            </p>
-
-            {/* Byte Video Showcase */}
-            <div 
-              className="movie anime brackets mt-16 cursor-pointer group"
-              onClick={() => openModal(projectMedia[2], projectMedia, 2)}
-            >
-              <div className="relative overflow-hidden">
-                <video 
-                  className="w-full object-cover"
-                  src="/videos/InShot_20240509_195843430.mp4"
-                  autoPlay
-                  loop
-                  muted
-                  playsInline
-                />
-                <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8 flex justify-between items-end">
-                  <div>
-                    <h3 className="dot an text-3xl md:text-5xl">
-                      Byte
-                      <span className="block text-base mt-2 font-serif">Peripherals E-Commerce</span>
-                    </h3>
-                  </div>
-                  {/* Play button indicator */}
-                  <div className="btn_play opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    <div className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center">
-                      <svg className="w-6 h-6 md:w-8 md:h-8 ml-1" viewBox="0 0 24 24" fill="white">
-                        <path d="M8 5v14l11-7z"/>
-                      </svg>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
-        </div>
-      </section>
-
-      <section id="mizumi-shorts" aria-label="YouTube Shorts">
-        <div className="inner">
-          <div className="mizumi-shorts-header">
-            <h2 className="dot an">SHORTS</h2>
-          </div>
-          <ul className="mizumi-shorts-row" role="list">
-            {shortsLinks.map((short) => {
-              const videoId = extractYouTubeVideoId(short.url);
-              const isActive = activeShortId === videoId;
-
-              return (
-              <li key={videoId} className="mizumi-shorts-item">
-                <article
-                  className={`mizumi-shorts-card${isActive ? ' is-active' : ''}`}
-                  onMouseEnter={() => setActiveShortId(videoId)}
-                  onMouseLeave={() => setActiveShortId(null)}
-                  onFocus={() => setActiveShortId(videoId)}
-                  onBlur={(event) => {
-                    if (!event.currentTarget.contains(event.relatedTarget)) {
-                      setActiveShortId(null);
-                    }
-                  }}
-                >
-                  <button
-                    type="button"
-                    className="mizumi-shorts-preview-frame"
-                    onClick={() => setActiveShortId((current) => (current === videoId ? null : videoId))}
-                    aria-label={`Play preview for ${short.title}`}
-                  >
-                    {isActive ? (
-                      <iframe
-                        title={`${short.title} preview`}
-                        src={`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&mute=1&playsinline=1&loop=1&playlist=${videoId}&controls=0&rel=0`}
-                        loading="lazy"
-                        allow="autoplay; encrypted-media; picture-in-picture"
-                        allowFullScreen
-                      />
-                    ) : (
-                      <span
-                        className="mizumi-shorts-thumb"
-                        role="img"
-                        aria-label={`${short.title} thumbnail`}
-                        style={{ backgroundImage: `url(https://i.ytimg.com/vi/${videoId}/hqdefault.jpg)` }}
-                      />
-                    )}
-                    <span className="mizumi-shorts-hover-info" aria-hidden="true">
-                      <span className="mizumi-shorts-hover-title">{short.title}</span>
-                      <span className="mizumi-shorts-hover-description">{short.description}</span>
-                    </span>
-                  </button>
-                  <div className="mizumi-shorts-info">
-                    <h3 className="mizumi-shorts-title">{short.title}</h3>
-                    <p className="mizumi-shorts-description">{short.description}</p>
-                    <a
-                      className="mizumi-shorts-link"
-                      href={short.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Open on YouTube
-                    </a>
-                  </div>
-                </article>
-              </li>
-              );
-            })}
-          </ul>
-          
         </div>
       </section>
 
