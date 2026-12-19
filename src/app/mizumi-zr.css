@@ -6,7 +6,7 @@
   background-color: #131613;
   color: #fff;
   font-family: serif;
-  font-size: 1.6rem;
+  font-size: 1rem;
   line-height: 1.8;
   letter-spacing: 0.05em;
   overflow-x: hidden;
@@ -74,12 +74,12 @@
 }
 
 #mizumi-sound h2 {
-  font-size: 2.6rem;
+  font-size: 1.625rem;
 }
 
 #mizumi-sound p {
   margin: 30px 0;
-  font-size: 1.4rem;
+  font-size: 0.875rem;
 }
 
 #mizumi-sound .btns {
@@ -239,7 +239,7 @@
 }
 
 #mizumi-lead .txt p {
-  font-size: 1.8rem;
+  font-size: 1.125rem;
   line-height: 2.2;
 }
 
@@ -427,18 +427,18 @@
 }
 
 #mizumi-about p {
-  font-size: 1.8rem;
+  font-size: 1.0625rem;
   line-height: 2.2;
 }
 
 @media (max-width: 767px) {
   #mizumi-about p {
-    font-size: 1.6rem;
+    font-size: 1rem;
   }
 }
 
 #mizumi-about .decode-subtitle {
-  font-size: 1.4rem;
+  font-size: 0.875rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
   opacity: 0.7;
@@ -446,7 +446,7 @@
 }
 
 #mizumi-about .decode-tech-stack {
-  font-size: 1.2rem;
+  font-size: 0.75rem;
   letter-spacing: 0.1em;
   opacity: 0.5;
   margin-top: 2rem;
@@ -459,12 +459,12 @@
 /* Title styles */
 .mizumi-page .ttl {
   margin-bottom: 1em;
-  font-size: 5.4rem;
+  font-size: 3rem;
 }
 
 @media (max-width: 767px) {
   .mizumi-page .ttl {
-    font-size: 3.4rem;
+    font-size: 2rem;
   }
 }
 
@@ -482,7 +482,7 @@
 }
 
 #mizumi-spec h2 {
-  font-size: 1.8rem;
+  font-size: 1.125rem;
 }
 
 #mizumi-spec .specs {
@@ -510,7 +510,7 @@
 
 #mizumi-spec .specs .spec h4 {
   margin-bottom: 1em;
-  font-size: 2.2rem;
+  font-size: 1.375rem;
 }
 
 @media (max-width: 767px) {
@@ -519,19 +519,19 @@
   }
   
   #mizumi-spec .specs .spec h4 {
-    font-size: 1.8rem;
+    font-size: 1.125rem;
   }
 }
 
 #mizumi-spec .specs .spec p {
   font-family: "Noto Sans JP", sans-serif;
-  font-size: 1.4rem;
+  font-size: 0.875rem;
   opacity: 0.75;
 }
 
 @media (max-width: 767px) {
   #mizumi-spec .specs .spec p {
-    font-size: 1.2rem;
+    font-size: 0.8125rem;
   }
 }
 
@@ -660,27 +660,27 @@
 }
 
 #mizumi-product ul h4 {
-  font-size: 2.4rem;
+  font-size: 1.5rem;
   font-weight: 600;
   line-height: 1.2;
 }
 
 @media (max-width: 767px) {
   #mizumi-product ul h4 {
-    font-size: 1.8rem;
+    font-size: 1.125rem;
   }
 }
 
 #mizumi-product ul h5 {
   margin-bottom: 0.6em;
-  font-size: 1.4rem;
+  font-size: 0.875rem;
   font-weight: 700;
   opacity: 0.75;
 }
 
 @media (max-width: 767px) {
   #mizumi-product ul h5 {
-    font-size: 1.2rem;
+    font-size: 0.75rem;
   }
 }
 
@@ -707,20 +707,20 @@
   transform: translate(-50%, -50%);
   width: 100%;
   text-align: center;
-  font-size: 11.11vw;
+  font-size: 7vw;
   text-transform: uppercase;
   color: #fff;
 }
 
 @media (max-width: 767px) {
   #mizumi-voice .header h2 {
-    font-size: 12vw;
+    font-size: 9vw;
   }
 }
 
 @media (min-width: 1440px) {
   #mizumi-voice .header h2 {
-    font-size: 16rem;
+    font-size: 10rem;
   }
 }
 
@@ -877,7 +877,7 @@
 
 #mizumi-voice article .head_ttl h2 {
   text-align: center;
-  font-size: 4rem;
+  font-size: 2.5rem;
   opacity: 0;
   filter: blur(10px);
   transition: opacity 0.3s ease-in, filter 0.5s ease-in;
@@ -887,7 +887,7 @@
 
 @media (max-width: 767px) {
   #mizumi-voice article .head_ttl h2 {
-    font-size: 3rem;
+    font-size: 1.75rem;
   }
 }
 
@@ -1692,7 +1692,7 @@
 
 #ts-works-gallery .ts-works-all-label {
   writing-mode: vertical-rl;
-  font-size: 1.875rem;
+  font-size: 1.25rem;
   font-weight: 500;
   line-height: 1;
   margin: 0;
@@ -1708,7 +1708,7 @@
 
 #ts-works-gallery .ts-works-all-link {
   font-family: serif;
-  font-size: 3.75rem;
+  font-size: 2.5rem;
   line-height: 1;
   margin: 2rem 0;
   text-decoration: none;
@@ -1830,7 +1830,7 @@
   }
   
   #ts-works-gallery .ts-works-all-link {
-    font-size: 6.5rem;
+    font-size: 4rem;
     margin: 2.5rem 0;
   }
   
@@ -1944,7 +1944,7 @@
 }
 
 #mizumi-voice article .comment li .txt b {
-  font-size: 18rem;
+  font-size: 9rem;
   line-height: 0.62;
   color: transparent;
   -webkit-text-stroke: 1px #fff;
@@ -1954,7 +1954,7 @@
 
 @media (max-width: 1100px) {
   #mizumi-voice article .comment li .txt b {
-    font-size: 11rem;
+    font-size: 6rem;
   }
 }
 
@@ -1967,14 +1967,14 @@
 }
 
 #mizumi-voice article .comment li .txt h3 {
-  font-size: 2.8rem;
+  font-size: 1.5rem;
   opacity: 0;
   transition: all 0.2s;
 }
 
 @media (max-width: 1100px) {
   #mizumi-voice article .comment li .txt h3 {
-    font-size: 2rem;
+    font-size: 1.25rem;
   }
 }
 
@@ -2025,7 +2025,7 @@
 
 #mizumi-pickup h2 {
   padding-left: 22px;
-  font-size: 5.6rem;
+  font-size: 3rem;
 }
 
 #mizumi-pickup h2::before {
@@ -2087,7 +2087,7 @@
   position: relative;
   background-color: #131613;
   text-align: center;
-  font-size: 1.4rem;
+  font-size: 0.875rem;
   color: #fff;
   z-index: 100;
   padding: 100px 0 60px;
@@ -2276,7 +2276,7 @@
 #mizumi-news li {
   display: flex;
   align-items: center;
-  font-size: 1.4rem;
+  font-size: 0.875rem;
   line-height: 1.2;
   color: #fff;
   list-style: none;
@@ -2284,7 +2284,7 @@
 
 #mizumi-news li time {
   padding-top: 0.4em;
-  font-size: 1.2rem;
+  font-size: 0.75rem;
 }
 
 #mizumi-news li h3 {
@@ -2338,21 +2338,21 @@
 }
 
 .mizumi-page .profile .head h3 {
-  font-size: 2.2rem;
+  font-size: 1.375rem;
   font-weight: 700;
   line-height: 1.1;
 }
 
 @media (max-width: 767px) {
   .mizumi-page .profile .head h3 {
-    font-size: 1.8rem;
+    font-size: 1.125rem;
   }
 }
 
 .mizumi-page .profile .head h3 b {
   display: block;
   margin-bottom: 0.5em;
-  font-size: 1.2rem;
+  font-size: 0.75rem;
   font-weight: normal;
 }
 
@@ -2376,14 +2376,14 @@
 
 .mizumi-page .profile .profile-body {
   margin: 20px 0 0 170px;
-  font-size: 1.4rem;
+  font-size: 0.875rem;
   line-height: 1.8;
 }
 
 @media (max-width: 767px) {
   .mizumi-page .profile .profile-body {
     margin: 20px 0 0;
-    font-size: 1.3rem;
+    font-size: 0.8125rem;
   }
 }
 
