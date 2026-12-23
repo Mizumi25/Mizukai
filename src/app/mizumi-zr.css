@@ -772,6 +772,7 @@
   height: 100vh;
   overflow: hidden;
   z-index: 0;
+  background-color: #131613; /* never transparent while the image loads */
   transition: filter 0.8s ease-out;
 }
 

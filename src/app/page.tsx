@@ -1008,33 +1008,33 @@ const Home: React.FC = () => {
         {/* Article 1 - EXACT Nikon structure with article_inner + clone */}
         <article>
           <div className="bg">
-            <Image src="/images/Home/Article1Bg.webp" alt="Developer" fill sizes="100vw" className="object-cover" />
+            <Image src="/images/Home/Article1Bg.webp" alt="Developer" fill sizes="100vw" loading="eager" className="object-cover" />
           </div>
 
           {/* Parallax Gallery - Taiki Sato Style */}
           <div className="parallax-gallery">
             <div className="parallax-image" data-speed="50">
-              <Image src="/images/Home/Article1Par1.webp" alt="Gallery 1" width={320} height={420} />
+              <Image src="/images/Home/Article1Par1.webp" alt="Gallery 1" width={320} height={420} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image" data-speed="80">
-              <Image src="/images/Home/Article1Par2.webp" alt="Gallery 2" width={280} height={380} />
+              <Image src="/images/Home/Article1Par2.webp" alt="Gallery 2" width={280} height={380} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image" data-speed="60">
-              <Image src="/images/Home/Article1Par3.webp" alt="Gallery 3" width={300} height={400} />
+              <Image src="/images/Home/Article1Par3.webp" alt="Gallery 3" width={300} height={400} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image" data-speed="70">
-              <Image src="/images/Home/Article1Par4.webp" alt="Gallery 4" width={310} height={410} />
+              <Image src="/images/Home/Article1Par4.webp" alt="Gallery 4" width={310} height={410} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image" data-speed="90">
-              <Image src="/images/Home/Article1Par5.webp" alt="Gallery 5" width={290} height={390} />
+              <Image src="/images/Home/Article1Par5.webp" alt="Gallery 5" width={290} height={390} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image" data-speed="55">
-              <Image src="/images/Home/Article1Par6.webp" alt="Gallery 6" width={330} height={430} />
+              <Image src="/images/Home/Article1Par6.webp" alt="Gallery 6" width={330} height={430} loading="eager" />
               <div className="bg-layer"></div>
             </div>
           </div>
@@ -1325,25 +1325,25 @@ const Home: React.FC = () => {
         {/* Article 2 - Full Stack Developer */}
         <article>
           <div className="bg">
-            <Image src="/images/Home/Article2Bg.webp" alt="Full Stack" fill sizes="100vw" className="object-cover" />
+            <Image src="/images/Home/Article2Bg.webp" alt="Full Stack" fill sizes="100vw" loading="eager" className="object-cover" />
           </div>
 
           {/* Parallax Gallery - 4 images + 2 dark placeholders */}
           <div className="parallax-gallery">
             <div className="parallax-image" data-speed="55">
-              <Image src="/images/Home/Article2Par1.webp" alt="Portfolio Hero" width={310} height={410} />
+              <Image src="/images/Home/Article2Par1.webp" alt="Portfolio Hero" width={310} height={410} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image" data-speed="85">
-              <Image src="/images/Home/Article2Par2.webp" alt="Gallery 2" width={290} height={390} />
+              <Image src="/images/Home/Article2Par2.webp" alt="Gallery 2" width={290} height={390} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image" data-speed="65">
-              <Image src="/images/Home/Article2Par3.webp" alt="Gallery 3" width={320} height={420} />
+              <Image src="/images/Home/Article2Par3.webp" alt="Gallery 3" width={320} height={420} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image" data-speed="75">
-              <Image src="/images/Home/Article2Par4.webp" alt="Gallery 4" width={300} height={400} />
+              <Image src="/images/Home/Article2Par4.webp" alt="Gallery 4" width={300} height={400} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image placeholder" data-speed="95">
@@ -1640,41 +1640,41 @@ const Home: React.FC = () => {
         {/* Article 3 - Digital Artist */}
         <article>
           <div className="bg">
-            <Image src="/images/Home/Article3Bg.webp" alt="Digital Art" fill sizes="100vw" className="object-cover" />
+            <Image src="/images/Home/Article3Bg.webp" alt="Digital Art" fill sizes="100vw" loading="eager" className="object-cover" />
           </div>
 
           {/* Parallax Gallery - 8 images */}
           <div className="parallax-gallery">
             <div className="parallax-image" data-speed="60">
-              <Image src="/images/Home/Article3Par1.webp" alt="Gallery 1" width={300} height={400} />
+              <Image src="/images/Home/Article3Par1.webp" alt="Gallery 1" width={300} height={400} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image" data-speed="90">
-              <Image src="/images/Home/Article3Par2.webp" alt="Gallery 2" width={320} height={420} />
+              <Image src="/images/Home/Article3Par2.webp" alt="Gallery 2" width={320} height={420} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image" data-speed="70">
-              <Image src="/images/Home/Article3Par3.webp" alt="Gallery 3" width={290} height={390} />
+              <Image src="/images/Home/Article3Par3.webp" alt="Gallery 3" width={290} height={390} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image" data-speed="80">
-              <Image src="/images/Home/Article3Par4.webp" alt="Gallery 4" width={310} height={410} />
+              <Image src="/images/Home/Article3Par4.webp" alt="Gallery 4" width={310} height={410} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image" data-speed="100">
-              <Image src="/images/Home/Article3Par5.webp" alt="Gallery 5" width={330} height={430} />
+              <Image src="/images/Home/Article3Par5.webp" alt="Gallery 5" width={330} height={430} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image" data-speed="65">
-              <Image src="/images/Home/Article3Par6.webp" alt="Gallery 6" width={280} height={380} />
+              <Image src="/images/Home/Article3Par6.webp" alt="Gallery 6" width={280} height={380} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image" data-speed="75">
-              <Image src="/images/Home/Article3Par7.webp" alt="Gallery 7" width={300} height={400} />
+              <Image src="/images/Home/Article3Par7.webp" alt="Gallery 7" width={300} height={400} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image" data-speed="85">
-              <Image src="/images/Home/Article3Par8.webp" alt="Gallery 8" width={310} height={410} />
+              <Image src="/images/Home/Article3Par8.webp" alt="Gallery 8" width={310} height={410} loading="eager" />
               <div className="bg-layer"></div>
             </div>
           </div>
@@ -1963,34 +1963,34 @@ const Home: React.FC = () => {
         {/* Article 4 - UI/UX Designer */}
         <article>
           <div className="bg">
-            <Image src="/images/Home/Article4Bg.webp" alt="UI/UX" fill sizes="100vw" className="object-cover" />
+            <Image src="/images/Home/Article4Bg.webp" alt="UI/UX" fill sizes="100vw" loading="eager" className="object-cover" />
           </div>
 
           {/* Parallax Gallery */}
           {/* Parallax Gallery - Taiki Sato Style */}
           <div className="parallax-gallery">
             <div className="parallax-image" data-speed="65">
-              <Image src="/images/Home/Article4Par1.webp" alt="Gallery 1" width={310} height={410} />
+              <Image src="/images/Home/Article4Par1.webp" alt="Gallery 1" width={310} height={410} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image" data-speed="95">
-              <Image src="/images/Home/Article4Par2.webp" alt="Gallery 2" width={280} height={380} />
+              <Image src="/images/Home/Article4Par2.webp" alt="Gallery 2" width={280} height={380} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image" data-speed="75">
-              <Image src="/images/Home/Article4Par3.webp" alt="Gallery 3" width={300} height={400} />
+              <Image src="/images/Home/Article4Par3.webp" alt="Gallery 3" width={300} height={400} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image" data-speed="85">
-              <Image src="/images/Home/Article4Par4.webp" alt="Gallery 4" width={320} height={420} />
+              <Image src="/images/Home/Article4Par4.webp" alt="Gallery 4" width={320} height={420} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image" data-speed="105">
-              <Image src="/images/Home/Article4Par5.webp" alt="Gallery 5" width={290} height={390} />
+              <Image src="/images/Home/Article4Par5.webp" alt="Gallery 5" width={290} height={390} loading="eager" />
               <div className="bg-layer"></div>
             </div>
             <div className="parallax-image" data-speed="70">
-              <Image src="/images/Home/Article4Par6.webp" alt="Gallery 6" width={330} height={430} />
+              <Image src="/images/Home/Article4Par6.webp" alt="Gallery 6" width={330} height={430} loading="eager" />
               <div className="bg-layer"></div>
             </div>
           </div>
